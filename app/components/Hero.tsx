@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Github, FileText, ArrowRight } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -68,7 +69,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="https://github.com"
+                href="https://github.com/NguyenVanLoi04"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-6 py-4 glass text-white font-medium rounded-full hover:bg-white/10 transition-colors duration-300 border border-white/10"
@@ -78,7 +79,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="/resume.pdf"
+                href="/FE_CV_Resume_V2.pdf"
                 target="_blank"
                 className="flex items-center gap-2 px-6 py-4 glass text-[#A1A1AA] font-medium rounded-full hover:text-white hover:bg-white/10 transition-colors duration-300 border border-transparent"
               >
@@ -137,11 +138,13 @@ export default function Hero() {
                 {/* Replace with actual image in real use case */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-brand-500/30 to-brand-400/20 group-hover:opacity-100 opacity-70 transition-opacity duration-500" />
                 <div className="absolute shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] inset-0" />
-                <span className="text-7xl font-bold opacity-80 group-hover:scale-110 transition-transform duration-500 tracking-tighter">
-                  LD
-                </span>
-
-                {/* Decorative elements */}
+                <Image
+                  src="/avatar.jpg"
+                  alt="Nguyen Van Loi - Frontend Developer"
+                  fill
+                  className="object-cover group-hover:scale-110 transition-transform duration-500"
+                  priority
+                />
                 <div className="absolute inset-0 rounded-full border border-white/5 scale-110 animate-[spin_10s_linear_infinite]" />
                 <div className="absolute inset-0 rounded-full border border-brand-500/20 scale-125 animate-[spin_15s_linear_infinite_reverse]" />
               </motion.div>

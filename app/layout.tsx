@@ -25,12 +25,21 @@ export const metadata: Metadata = {
     title: "Nguyen Van Loi | Frontend Developer",
     description: "Building beautiful, responsive user interfaces and robust web applications.",
     siteName: "Nguyen Van Loi Portfolio",
+    images: [
+      {
+        url: "/avatar.jpg",
+        width: 800,
+        height: 600,
+        alt: "Nguyen Van Loi - Frontend Developer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Nguyen Van Loi | Frontend Developer",
     description: "Building beautiful, responsive user interfaces and robust web applications.",
     creator: "@loidev", // Optional: Update to actual twitter handle if available
+    images: ["/avatar.jpg"],
   },
   robots: {
     index: true,
@@ -44,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
