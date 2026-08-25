@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="py-8 border-t border-white/5 relative">
       <div className="container mx-auto px-6 max-w-5xl flex flex-col md:flex-row justify-between items-center gap-4">
         <div className="text-sm text-zinc-500 font-mono">
-          © {new Date().getFullYear()} Built by Nguyen Van Loi.
+          © 2024 by VanLoi1312
         </div>
 
         <div className="flex gap-6">
