@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://loi-dev-portfolio.vercel.app"),
   title: "Nguyen Van Loi | Frontend Developer",
   description: "Portfolio of Nguyen Van Loi, a Frontend Developer specializing in React, Next.js, and modern web ecosystems.",
   keywords: ["VanLoi1312", "VanLoiShy04", "Nguyen Van Loi", "Frontend Developer", "Next.js", "React", "Tailwind", "Portfolio", "Frontend", "Web Development"],
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://loi-dev.com", // Adjust domain when deploying
+    url: "https://loi-dev-portfolio.vercel.app",
     title: "Nguyen Van Loi | Frontend Developer",
     description: "Building beautiful, responsive user interfaces and robust web applications.",
     siteName: "Nguyen Van Loi Portfolio",
