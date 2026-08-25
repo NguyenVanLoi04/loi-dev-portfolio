@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Nguyen Van Loi | Frontend Developer",
   description: "Portfolio of Nguyen Van Loi, a Frontend Developer specializing in React, Next.js, and modern web ecosystems.",
-  keywords: ["Nguyen Van Loi", "Frontend Developer", "Next.js", "React", "Tailwind", "Portfolio", "Frontend", "Web Development"],
+  keywords: ["VanLoi1312", "VanLoiShy04", "Nguyen Van Loi", "Frontend Developer", "Next.js", "React", "Tailwind", "Portfolio", "Frontend", "Web Development"],
   authors: [{ name: "Nguyen Van Loi" }],
   creator: "Nguyen Van Loi",
   openGraph: {
