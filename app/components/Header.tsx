@@ -29,7 +29,7 @@ export default function Header() {
           className="flex-shrink-0 mr-8 text-xl font-extrabold tracking-tight leading-tight group"
         >
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-blue-500 drop-shadow-[0_0_15px_rgba(168,85,247,0.4)] group-hover:drop-shadow-[0_0_25px_rgba(168,85,247,0.7)] transition-all duration-300">
-            Loi Dev
+            Van Loi
           </span>
         </Link>
 
