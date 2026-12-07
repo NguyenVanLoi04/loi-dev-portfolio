@@ -49,8 +49,8 @@ export default function Hero() {
               transition={{ delay: 0.5, duration: 0.8 }}
               className="text-lg md:text-xl text-[#A1A1AA] max-w-lg leading-relaxed font-light mb-10"
             >
-              Building beautiful, responsive user interfaces and robust web applications.
-              Specialized in React, Next.js, and modern frontend ecosystems.
+              Building beautiful, responsive user interfaces and robust web &amp; mobile applications.
+              Specialized in React, Next.js, React Native, and modern frontend ecosystems.
             </motion.p>
 
             {/* Action Buttons */}
@@ -66,25 +66,6 @@ export default function Hero() {
               >
                 View Projects
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-
-              <a
-                href="https://github.com/NguyenVanLoi04"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 px-6 py-4 glass text-white font-medium rounded-full hover:bg-white/10 transition-colors duration-300 border border-white/10"
-              >
-                <Github className="w-5 h-5" />
-                <span className="hidden sm:inline">GitHub</span>
-              </a>
-
-              <a
-                href="/FE_CV_Resume_V2.pdf"
-                target="_blank"
-                className="flex items-center gap-2 px-6 py-4 glass text-[#A1A1AA] font-medium rounded-full hover:text-white hover:bg-white/10 transition-colors duration-300 border border-transparent"
-              >
-                <FileText className="w-5 h-5" />
-                <span className="hidden sm:inline">CV</span>
               </a>
             </motion.div>
           </div>
@@ -139,7 +120,7 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-tr from-brand-500/30 to-brand-400/20 group-hover:opacity-100 opacity-70 transition-opacity duration-500" />
                 <div className="absolute shadow-[inset_0_0_50px_rgba(0,0,0,0.5)] inset-0" />
                 <Image
-                  src="/avatar.jpg"
+                  src="/ImageProfile.png"
                   alt="Nguyen Van Loi - Frontend Developer"
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"

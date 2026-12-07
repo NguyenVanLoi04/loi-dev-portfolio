@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Zap, Server, Sparkles } from "lucide-react";
+import { Zap, Server, Sparkles, Smartphone } from "lucide-react";
 
 export default function About() {
   const strengths = [
@@ -16,6 +16,10 @@ export default function About() {
     {
       icon: <Sparkles className="w-5 h-5 text-brand-500" />,
       text: "Pixel-Perfect UI",
+    },
+    {
+      icon: <Smartphone className="w-5 h-5 text-brand-500" />,
+      text: "Cross-Platform Mobile (React Native)",
     },
   ];
 
@@ -40,8 +44,8 @@ export default function About() {
               className="text-2xl md:text-3xl text-zinc-300 leading-snug font-medium"
             >
               I bridge the gap between design and robust backend infrastructure,
-              creating experiences that look beautiful and perform perfectly
-              under the hood.
+              crafting seamless web and mobile experiences that look beautiful
+              and perform perfectly under the hood.
             </motion.p>
 
             <motion.p
@@ -51,7 +55,7 @@ export default function About() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-zinc-500 leading-relaxed max-w-2xl"
             >
-              With 1.5 years of intensive experience in the modern JavaScript/TypeScript ecosystem, I have successfully architected and delivered robust, production-ready applications. My expertise spans across complex enterprise dashboards, dynamic customer loyalty systems, Zalo Mini Apps, and high-performance mobile applications (React Native/Expo). I take pride in transforming complex business requirements into scalable, clean, and pixel-perfect digital products end-to-end.
+              With 1.5 years of intensive experience in the modern JavaScript/TypeScript ecosystem, I have successfully architected and delivered robust, production-ready web and mobile applications. My expertise spans across complex enterprise dashboards, dynamic customer loyalty systems, Zalo Mini Apps, and cross-platform mobile apps built with React Native and Expo. I take pride in transforming complex business requirements into scalable, clean, and pixel-perfect digital products end-to-end.
             </motion.p>
 
             {/* Core Strengths */}

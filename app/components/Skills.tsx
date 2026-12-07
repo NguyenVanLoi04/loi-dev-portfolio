@@ -50,12 +50,14 @@ export default function Skills() {
                 Frontend Ecosystem
               </h4>
               <p className="text-zinc-400 text-sm">
-                Primary focus on modern React architecture.
+                Primary focus on modern React &amp; React Native architecture.
               </p>
 
               <div className="flex flex-wrap justify-center gap-2 mt-4">
                 {[
                   "React 19",
+                  "React Native",
+                  "Expo",
                   "Next.js",
                   "TypeScript",
                   "TailwindCSS",

@@ -6,6 +6,26 @@ import { ExternalLink, Github } from "lucide-react";
 export default function Projects() {
   const projects = [
     {
+      title: "VitaDairy Mobile App - Loyalty & Rewards",
+      description:
+        "A cross-platform mobile loyalty and rewards application that enables users to scan QR/barcodes, accumulate reward points, track transaction history, and redeem gifts seamlessly.",
+      tech: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "TanStack Query",
+        "Redux Toolkit",
+        "RESTful API",
+        "Axios",
+        "React Hook Form",
+        "Zod",
+      ],
+      github: "#",
+      live: "#",
+      status: "Live",
+      image: "/Vitadairy_mobile_app.jpg",
+    },
+    {
       title: "MB Tracker Expense Mobile",
       description:
         "A smart personal finance management app. Integrated with AI OCR for receipt scanning and automatic category extraction. Built with a robust Layered Architecture.",
