@@ -48,8 +48,8 @@ export default function Projects() {
     {
       title: "VitaDairy Customer Loyalty System",
       description:
-        "A mobile-first web application that allows users to scan QR codes using their device camera, track their reward coin history, and seamlessly redeem gifts online.",
-      tech: ["Next.js 14", "TypeScript", "Tailwind", "React Query", "React Hook Form"],
+        "A mobile-first web application built with Next.js, TypeScript, Tailwind CSS, and Shadcn UI, integrating GraphQL APIs to let users scan QR codes using their device camera, track reward coin history, and seamlessly redeem gifts online.",
+      tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Shadcn UI", "GraphQL", "React Query", "React Hook Form"],
       github: "#",
       live: "#",
       status: "Live",
